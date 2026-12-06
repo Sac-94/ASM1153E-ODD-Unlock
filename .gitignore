@@ -1,0 +1,23 @@
+# Proprietary firmware binaries and flashing tools (do not commit)
+*.bin
+*.rom
+*.exe
+*.dll
+*.zip
+*.rar
+*.7z
+*.pdf
+*.docx
+*.xls
+*.xlsx
+
+# Local backups and logs
+backups/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
